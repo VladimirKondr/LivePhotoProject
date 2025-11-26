@@ -20,7 +20,6 @@ public class MainActivity extends AppCompatActivity {
                     // Успешно! Получаем путь к файлу
                     String filePath = result.getData().getStringExtra(QrScannerActivity.EXTRA_QR_CODE_PATH);
                     
-                    // TODO: Здесь ваш коллега будет вызывать плеер с полученным filePath
                     Toast.makeText(this, "Видеофайл: " + filePath, Toast.LENGTH_LONG).show();
                     
                 } else {
