@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <!-- Запрашиваем доступ к камере. uses-permission более прямой, чем uses-feature -->
+    <uses-permission android:name="android.permission.CAMERA" />
+    <!-- uses-feature полезен, чтобы Google Play не показывал приложение на устройствах без камеры -->
+    <uses-feature android:name="android.hardware.camera.any" android:required="true" />
+
+    <application
+        android:label="LivePhoto Core"
+        android:theme="@style/Theme.AppCompat.Light.DarkActionBar">
+
+        <!-- Основная Activity, которая запускает приложение -->
+        <activity
+            android:name=".MainActivity"
+            android:exported="true">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity>
+
+        <!-- Activity для сканирования QR-кодов -->
+        <activity
+            android:name=".QrScannerActivity"
+            android:screenOrientation="portrait"
+            android:theme="@style/Theme.AppCompat.NoActionBar" />
+
+    </application>
+
+</manifest>
